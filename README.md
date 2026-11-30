@@ -19,6 +19,11 @@ Loopline is a mini social media app with an editable profile, a chronological fe
 | Database | MongoDB |
 | Build | npm, Maven |
 
+## Screenshot
+
+![ShopEase screenshot 1](image/img1.png)
+![ShopEase screenshot 2](image/img2.png)
+
 ## Project structure
 
 | Path | Contents |
